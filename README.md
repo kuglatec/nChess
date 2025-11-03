@@ -1,2 +1,2 @@
 # nChess
-N dimensional chess
+(N) dimensional chess because why not
